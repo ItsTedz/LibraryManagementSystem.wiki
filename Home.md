@@ -71,7 +71,7 @@ The project includes automated tests for searching, sorting and larger datasets.
 
 The latest recorded automated test run passed all six tests.
 
-The performance test was also increased to one million book objects.
+The performance test was also increased to one million books.
 
 8. Known Design Decisions
 
